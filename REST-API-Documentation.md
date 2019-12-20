@@ -1,7 +1,5 @@
 # Olivia Backend REST API Documentation 1.0.0-SNAPSHOT
 
-## !!!NOT COMPLETE YET!!!
-
 ### Request Pattern
 
 With Proxy: `https://{host}/backend/{module}/{function}`
@@ -160,6 +158,182 @@ GET https://....../broker-port
 Response:
 
 `5672`
+
+----
+
+
+
+#### Auth Module
+
+**Endpoint:** `/auth`
+
+
+
+**Description:**
+Login and registration
+
+
+
+#### Auth Module Functions
+
+----
+
+
+
+#### Login
+
+**Endpoint:** `/auth/login`
+
+**Method:** POST
+
+
+
+**Description:**
+
+Login with an email address and a password.
+Displays the access token if authentication succeeds.
+
+
+
+**Example:**
+
+Request:
+
+```http
+POST https://....../auth/login
+
+{
+	"email": "peter.griffin@gmail.com",
+	"password":"d04b98f48e8f8bcc15c6ae5ac050801cd6dcfd428fb5f9e65c4e16e7807340fa"
+}
+```
+
+Response:
+
+```json
+{
+    "code": 200,
+    "message": "OK",
+    "timestamp": "2019-09-22 17:46:02",
+    "content": "chiMmAEKvtAgQbitqmLCoKtQ2W3DYSWs"
+}
+```
+
+----
+
+
+
+#### Register
+
+**Endpoint:** `/auth/register`
+
+**Method:** POST
+
+**Headers:** `PUBLIC-KEY` : `{first public key}`
+
+
+
+**Description:**
+
+Register a new user.
+
+
+
+**Example:**
+
+Request:
+
+```http
+PUBLIC-KEY: VGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIHRoZSBsYXp5.....
+
+POST https://....../auth/register
+
+{
+	"username": "leon",
+	"email": "leon@gmail.com",
+	"password": "d04b98f48e8f8bcc15c6ae5ac050801cd6dcfd428fb5f9e65c4e16e7807340fa"
+}
+```
+
+Response:
+
+```json
+{
+    "code": 200,
+    "message": "OK",
+    "timestamp": "2019-09-22 17:46:02",
+    "content": "chiMmAEKvtAgQbitqmLCoKtQ2W3DYSWs"
+}
+```
+
+----
+
+
+
+#### Chat Module
+
+**Endpoint:** `/chat`
+
+
+
+**Description:**
+
+Send messages to the queue
+
+
+
+## Chat Module Functions
+
+
+
+#### Send Message
+
+**Endpoint:** `/chat/send`
+
+**Method:** POST
+
+**Headers:** `ACCESS-TOKEN` : `{sending access token}`
+
+
+
+**Description:**
+
+Send a message to a users queue.
+
+The access token must be the sending users one.
+
+Both users have to exist.
+
+
+
+**Example:**
+
+```http
+ACCESS-TOKEN: chiMmAEKvtAgQbitqmLCoKtQ2W3DYSWs
+
+POST https://....../chat/send
+
+{
+	"mid": "4fcc9245-1e2a-4db7-ad5a-66115c4eba96",
+	"from": "30c8a188-a220-427e-9a39-24ea3a66f863",
+	"to": "0ed3b28f-e200-4dab-8110-0db86d0fcfda",
+	"timestamp": "2019-09-22 17:46:02",
+	"type": "TEXT",
+	"content": "{encrypted message}",
+	"cid": "0f3867aa-3b47-4741-96b7-02222081b8bb"
+}
+```
+
+Response:
+
+```json
+{
+    "code": 200,
+    "message": "OK",
+    "timestamp": "2019-09-22 17:46:02",
+    "content": null
+}
+```
 
 ----
 
