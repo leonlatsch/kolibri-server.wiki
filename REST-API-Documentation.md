@@ -22,6 +22,149 @@ Without Proxy: `http://{host}:{port}/module/function`
 
 ### Modules
 
+----
+
+#### Common Module
+
+**Endpoint:** `/`
+
+**Description:**
+
+Common functions.
+
+
+
+#### Common Module Functions
+
+----
+
+#### Overview Page
+
+**Endpoint:** `/`
+
+**Method:** GET
+
+
+
+**Description:**
+
+Display a Overview Page
+
+
+
+**Example:**
+
+Request:
+
+```http
+GET https://....../
+```
+
+Response:
+
+`Running Olivia Backend Version 1.0.0 See the GitHub Wiki for Documentation`
+
+----
+
+
+
+#### Healthcheck
+
+**Endpoint:** `/`
+
+**Method:** GET
+
+
+
+**Description:**
+
+Healthcheck endpoint
+
+
+
+**Example:**
+
+Request:
+
+```http
+GET https://....../healthcheck
+```
+
+Response:
+
+```json
+{
+    "code": 200,
+    "message": "OK",
+    "timestamp": "2019-09-22 17:46:02",
+    "content": null
+}
+```
+
+----
+
+
+
+#### Display Version
+
+**Endpoint:** `/version`
+
+**Method:** GET
+
+
+
+**Description:**
+
+Display the play version
+
+
+
+**Example:**
+
+Request:
+
+```http
+GET https://....../version
+```
+
+Response:
+
+`1.0.0`
+
+------
+
+
+
+#### Overview Page
+
+**Endpoint:** `/broker-port`
+
+**Method:** GET
+
+
+
+**Description:**
+
+Display the plain broker port
+
+
+
+**Example:**
+
+Request:
+
+```http
+GET https://....../broker-port
+```
+
+Response:
+
+`5672`
+
+----
+
+
+
 #### User Module
 
 **Endpoint:** `/user/{function}`
@@ -34,9 +177,7 @@ Used to get, update or delete all user related information such as email address
 
 #### User Module Functions:
 
----
-
-
+----
 
 #### Get all users
 
@@ -542,7 +683,7 @@ Response: 200 OK
 }
 ```
 
----
+----
 
 
 
