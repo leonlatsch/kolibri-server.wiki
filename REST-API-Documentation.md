@@ -1,5 +1,3 @@
-# Olivia Backend REST API Documentation 1.0.0-SNAPSHOT
-
 ### Request Pattern
 
 With Proxy: `https://{host}/backend/{module}/{function}`
