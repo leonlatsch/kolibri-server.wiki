@@ -28,7 +28,7 @@ In order to setup your server you will need the following steps:
 
 Use `configure.sh` to configure the backend.
 
-It has two options: `reset` and `init` passed as parameters
+It has two options: `reset` and `init` passed as parameters.
 
 - `reset` just does a git reset on all the configuration files.
 - `init` leads you through a setup process where you can configure the following things:
@@ -37,7 +37,7 @@ It has two options: `reset` and `init` passed as parameters
   - MQ broker port
   - Proxy domain
   - Proxy email address (for Let's Encrypt)
-  - Proxy dashboard uses
+  - Proxy dashboard users
 
 
 
