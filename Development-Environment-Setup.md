@@ -14,3 +14,4 @@ You can set these up manually or use the `docker-compose.yml` file.
 
 Simply run `(sudo) docker-compose up -d database queue` to run both with docker.
 
+Additionally your will have to change the configuration in `config/application.yml` to your development instances. E.g. `localhost`.
