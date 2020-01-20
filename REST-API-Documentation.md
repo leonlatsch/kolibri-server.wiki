@@ -66,7 +66,7 @@ Response:
 
 #### Healthcheck
 
-**Endpoint:** `/`
+**Endpoint:** `/healthcheck`
 
 **Method:** GET
 
