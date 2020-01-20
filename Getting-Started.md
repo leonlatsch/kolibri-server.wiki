@@ -72,5 +72,5 @@ After finishing the configuration you can start the backend with `(sudo) docker-
 
 
 
-If your find any problems feel free to create a issue or submit a pull request.
+If your find any problems feel free to create an issue or submit a pull request.
 
