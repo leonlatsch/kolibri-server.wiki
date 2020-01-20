@@ -2,7 +2,7 @@
 
 With Proxy: `https://{host}/backend/{module}/{function}`
 
-Without Proxy: `http://{host}:{port}/module/function`
+Without Proxy: `http://{host}:{port}/{module}/{function}`
 
 * **Host:** The host is the ip address or domain name of the server running the REST API.
 
