@@ -211,7 +211,7 @@ Response:
 ```json
 {
     "code": 200,
-    "message": "OK",
+    "message": "AUTHORIZED",
     "timestamp": "2019-09-22 17:46:02",
     "content": "chiMmAEKvtAgQbitqmLCoKtQ2W3DYSWs"
 }
@@ -259,6 +259,48 @@ Response:
 {
     "code": 200,
     "message": "OK",
+    "timestamp": "2019-09-22 17:46:02",
+    "content": "chiMmAEKvtAgQbitqmLCoKtQ2W3DYSWs"
+}
+```
+
+----
+
+
+
+#### Admin Login
+
+**Endpoint:** `/auth/admin/login`
+
+**Method:** POST
+
+
+
+**Description:**
+
+Login with the pre-configured admin user.
+
+
+
+**Example:**
+
+Request:
+
+```http
+POST https://....../auth/admin/login
+
+{
+	"username": "admin",
+	"password": "admin"
+}
+```
+
+Response:
+
+```json
+{
+    "code": 200,
+    "message": "AUTHORIZED",
     "timestamp": "2019-09-22 17:46:02",
     "content": "chiMmAEKvtAgQbitqmLCoKtQ2W3DYSWs"
 }
