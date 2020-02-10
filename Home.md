@@ -1,1 +1,1 @@
-The Wiki was moved [here](https://olivia.leonlatsch.dev).
+You can find the Wiki [here](https://olivia.leonlatsch.dev).
